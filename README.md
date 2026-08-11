@@ -1,4 +1,5 @@
-# Hola soy Franco Bugna 👋 estudiante de Ingenieria en Inteligencia Artificial en San Andres.
+# Hola soy Franco Bugna 👋 
+##estudiante de Ingenieria en Inteligencia Artificial en San Andres.
 
 ## 🛠️ stack
 Python · JavaScript · TypeScript · Node.js · Next.js · HTML/CSS · TailwindCSS
